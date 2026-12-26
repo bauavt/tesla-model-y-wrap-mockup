@@ -7,7 +7,18 @@ için hazırlandı; takımın görselini araç üzerinde denemek ve sunmak için
 > Resmî bir Tesla ürünü değildir; Tesla, Inc. ile bağlantısı yoktur.
 > *Unofficial BAU AVT team livery mockup for the Tesla Model Y Paint Shop (custom wraps).*
 
-![Model Y 2020–2024 önizleme](out/modely/onizleme.png)
+<p align="center">
+  <img src="docs/model-y-2023-on-sol.jpg" width="32%" alt="Model Y 2023 — önden sol">
+  <img src="docs/model-y-2023-on-sag.jpg" width="32%" alt="Model Y 2023 — önden sağ">
+  <img src="docs/model-y-2023-arka-sol.jpg" width="32%" alt="Model Y 2023 — arkadan sol">
+</p>
+<p align="center"><sub>Model Y 2023'ün kendi ekranında (Paint Shop) <code>out/modely/BAUAVT.png</code> ile.</sub></p>
+
+<details><summary>Düz şablon önizlemesi</summary>
+
+![Model Y 2020–2024 şablon önizlemesi](out/modely/onizleme.png)
+
+</details>
 
 ## Tasarım
 
@@ -30,6 +41,8 @@ Her klasörde:
 - `BAUAVT-4096.png` — sunum için 4× çözünürlük
 - `BAUAVT.svg` — vektör kaynak
 - `onizleme.png` — şablon çizgileriyle önizleme
+
+`docs/` klasöründe aracın ekranından alınmış görüntüler var.
 
 Doğru modelin dosyasını kullanın; 2025 dosyası 2020–2024 kasaya oturmaz (ve tersi).
 Premium, Performance ve Model Y L şablonları farklıdır, şimdilik desteklenmiyor.
